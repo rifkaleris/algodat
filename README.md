@@ -13,37 +13,37 @@
 
 ---
 
-## 📖 Tentang Library
-**Algodat** adalah pustaka (library) algoritma dan struktur data berbahasa **Java 17+** yang ringan dan dibuat tanpa *external dependencies*. Cocok digunakan untuk kebutuhan pembelajaran, eksperimen algoritma, maupun referensi implementasi struktur data murni.
+## 📖 About the Library
+**Algodat** is a lightweight algorithms and data structures library written in **Java 17+** with **zero external dependencies**. It is designed for learning, algorithmic experimentation, and as a clean reference for pure Java data structure implementations.
 
 ---
 
-## 🧭 Peta Modul & Dokumentasi
+## 🧭 Modules & Documentation
 
-| Kategori | Modul | File Dokumentasi |
+| Category | Module | Documentation |
 | :--- | :--- | :--- |
-| **Linear** | Linked List (Singly, Doubly, Circular) | [Lihat Docs](./docs/LINKED_LIST.md) |
-| **Linear** | Stack (LinkedStack, Infix to Postfix) | [Lihat Docs](./docs/STACK.md) |
-| **Linear** | Queue (Linked, Circular Array, Priority) | [Lihat Docs](./docs/QUEUE.md) |
-| **Non-Linear** | Tree (Binary Tree, BST, Heap Tree) | [Lihat Docs](./docs/TREE.md) |
-| **Non-Linear** | Graph (Dijkstra, MST, Cycle Detection) | [Lihat Docs](./docs/GRAPH.md) |
-| **Algorithms** | Sorting (Bubble, Insertion, Merge, Quick, Selection) | [Lihat Docs](./docs/SORTING.md) |
-| **Report** | Laporan Teknis & Analisis Kompleksitas | [Baca Laporan](./docs/TECHNICAL_REPORT.md) |
+| **Linear** | Linked List (Singly, Doubly, Circular) | [View Docs](./docs/LINKED_LIST.md) |
+| **Linear** | Stack (LinkedStack, Infix to Postfix) | [View Docs](./docs/STACK.md) |
+| **Linear** | Queue (Linked, Circular Array, Priority) | [View Docs](./docs/QUEUE.md) |
+| **Non-Linear** | Tree (Binary Tree, BST, Heap Tree) | [View Docs](./docs/TREE.md) |
+| **Non-Linear** | Graph (Dijkstra, MST, Cycle Detection) | [View Docs](./docs/GRAPH.md) |
+| **Algorithms** | Sorting (Bubble, Insertion, Merge, Quick, Selection) | [View Docs](./docs/SORTING.md) |
+| **Report** | Technical Report & Complexity Analysis | [Read Report](./docs/TECHNICAL_REPORT.md) |
 
 ---
 
-## 📂 Struktur Direktori
+## 📂 Directory Structure
 
 ```text
 algodat/
-├── docs/                 # Dokumentasi per modul & laporan teknis
+├── docs/                 # Module documentation & technical report
 └── src/
     └── algodat/
-        ├── demo/         # Contoh penggunaan & SelfTest
-        ├── graph/        # Implementasi Graph, Dijkstra, MST, CycleDetection
-        ├── linkedlist/   # Singly, Doubly, dan Circular Linked List
-        ├── oop/          # Contoh konsep OOP (Shape, Circle, dll.)
+        ├── demo/         # Usage examples & SelfTest
+        ├── graph/        # Graph, Dijkstra, MST, and CycleDetection
+        ├── linkedlist/   # Singly, Doubly, and Circular Linked Lists
+        ├── oop/          # OOP concept examples (Shape, Circle, etc.)
         ├── queue/        # Queue, CircularArray, DoublyLinked, PriorityQueue
-        ├── sorting/      # Kumpulan algoritma pengurutan
-        ├── stack/        # Stack & konversi Infix ke Postfix
-        └── tree/         # BinaryTree, BST, dan HeapTree
+        ├── sorting/      # Collection of sorting algorithms
+        ├── stack/        # Stack & Infix-to-Postfix converter
+        └── tree/         # BinaryTree, BST, and HeapTree
