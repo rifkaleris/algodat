@@ -1,155 +1,49 @@
-| **[ Home ]** | [Linked List](docs/LINKED_LIST.md) | [Sorting](docs/SORTING.md) | [Stack](docs/STACK.md) | [Queue](docs/QUEUE.md) | [Tree](docs/TREE.md) | [Graph](docs/GRAPH.md) | [Technical Report](docs/TECHNICAL_REPORT.md) |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+<div align="center">
+
+# ⚡ Algodat
+
+**A Zero-Dependency Java Algorithms & Data Structures Library**
+
+[![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
+[![Modules](https://img.shields.io/badge/Modules-8-2563EB?style=for-the-badge)](src/algodat)
+[![Dependencies](https://img.shields.io/badge/Dependencies-Zero-10B981?style=for-the-badge)]()
+[![Tests](https://img.shields.io/badge/Self%20Tests-1167%20Passed-success?style=for-the-badge&logo=checkmarx&logoColor=white)](src/algodat/demo/SelfTest.java)
+
+</div>
 
 ---
 
-# Algodat
+## 📖 Tentang Library
+**Algodat** adalah pustaka (library) algoritma dan struktur data berbahasa **Java 17+** yang ringan dan dibuat tanpa *external dependencies*. Cocok digunakan untuk kebutuhan pembelajaran, eksperimen algoritma, maupun referensi implementasi struktur data murni.
 
-![Java](https://img.shields.io/badge/Java-17%2B-orange?style=flat-square&logo=openjdk&logoColor=white) [![Build](https://github.com/rifkaleris/ALGORITHM-DATA-STRUCTURE-LIBRARY/actions/workflows/build.yml/badge.svg)](https://github.com/rifkaleris/ALGORITHM-DATA-STRUCTURE-LIBRARY/actions/workflows/build.yml) ![Packages](https://img.shields.io/badge/Packages-8-blue?style=flat-square) ![Dependencies](https://img.shields.io/badge/Dependencies-0-brightgreen?style=flat-square) ![Self test](https://img.shields.io/badge/Self%20test-1167%20checks-brightgreen?style=flat-square)
+---
 
-**Algodat** is a small Algorithms & Data Structures library for **Java 17+** with **zero external dependencies**: linked lists, sorting, stacks, queues, trees and graphs, each with a runnable demo, a full API reference and a complexity table.
+## 🧭 Peta Modul & Dokumentasi
 
-## Module Index
+| Kategori | Modul | File Dokumentasi |
+| :--- | :--- | :--- |
+| **Linear** | Linked List (Singly, Doubly, Circular) | [Lihat Docs](./docs/LINKED_LIST.md) |
+| **Linear** | Stack (LinkedStack, Infix to Postfix) | [Lihat Docs](./docs/STACK.md) |
+| **Linear** | Queue (Linked, Circular Array, Priority) | [Lihat Docs](./docs/QUEUE.md) |
+| **Non-Linear** | Tree (Binary Tree, BST, Heap Tree) | [Lihat Docs](./docs/TREE.md) |
+| **Non-Linear** | Graph (Dijkstra, MST, Cycle Detection) | [Lihat Docs](./docs/GRAPH.md) |
+| **Algorithms** | Sorting (Bubble, Insertion, Merge, Quick, Selection) | [Lihat Docs](./docs/SORTING.md) |
+| **Report** | Laporan Teknis & Analisis Kompleksitas | [Baca Laporan](./docs/TECHNICAL_REPORT.md) |
 
-| Package | Classes | Documentation | Demo runner |
-|---|---|---|---|
-| `algodat.linkedlist` | `Node`, `DoubleNode`, `LinkedList`, `SinglyLinkedList`, `CircularSinglyLinkedList`, `DoublyLinkedList`, `CircularDoublyLinkedList`, `Book` | [Linked List](docs/LINKED_LIST.md) | `algodat.demo.LinkedListDemo` |
-| `algodat.sorting` | `BubbleSort`, `SelectionSort`, `InsertionSort`, `MergeSort`, `QuickSort` | [Sorting](docs/SORTING.md) | `algodat.demo.SortingDemo` |
-| `algodat.stack` | `Stack`, `LinkedStack`, `InfixToPostfix` | [Stack](docs/STACK.md) | `algodat.demo.StackDemo` |
-| `algodat.queue` | `Queue`, `LinkedQueue`, `DoublyLinkedQueue`, `CircularArrayQueue`, `PriorityNode`, `PriorityQueue` | [Queue](docs/QUEUE.md) | `algodat.demo.QueueDemo` |
-| `algodat.tree` | `TreeNode`, `BinaryTree`, `BinarySearchTree`, `HeapTree` | [Tree](docs/TREE.md) | `algodat.demo.TreeDemo` |
-| `algodat.graph` | `Edge`, `Graph`, `CycleDetection`, `MST`, `Dijkstra` | [Graph](docs/GRAPH.md) | `algodat.demo.GraphDemo` |
-| `algodat.oop` | `Shape`, `Circle`, `Rectangle`, `Square` | [Technical Report](docs/TECHNICAL_REPORT.md) | `algodat.demo.OopDemo` |
-| `algodat.demo` | `AllDemos`, `LinkedListDemo`, `SortingDemo`, `StackDemo`, `QueueDemo`, `TreeDemo`, `GraphDemo`, `OopDemo`, `SelfTest` | [Technical Report](docs/TECHNICAL_REPORT.md) | `algodat.demo.AllDemos` |
+---
 
-## Directory Tree
+## 📂 Struktur Direktori
 
 ```text
 algodat/
-├── .github/
-│   └── workflows/
-│       └── build.yml
-├── .gitignore
-├── README.md
-├── docs/
-│   ├── LINKED_LIST.md
-│   ├── SORTING.md
-│   ├── STACK.md
-│   ├── QUEUE.md
-│   ├── TREE.md
-│   ├── GRAPH.md
-│   └── TECHNICAL_REPORT.md
+├── docs/                 # Dokumentasi per modul & laporan teknis
 └── src/
     └── algodat/
-        ├── linkedlist/
-        │   ├── Node.java
-        │   ├── DoubleNode.java
-        │   ├── LinkedList.java
-        │   ├── SinglyLinkedList.java
-        │   ├── CircularSinglyLinkedList.java
-        │   ├── DoublyLinkedList.java
-        │   ├── CircularDoublyLinkedList.java
-        │   └── Book.java
-        ├── sorting/
-        │   ├── BubbleSort.java
-        │   ├── SelectionSort.java
-        │   ├── InsertionSort.java
-        │   ├── MergeSort.java
-        │   ├── QuickSort.java
-        │   └── ListSupport.java
-        ├── stack/
-        │   ├── Stack.java
-        │   ├── LinkedStack.java
-        │   └── InfixToPostfix.java
-        ├── queue/
-        │   ├── Queue.java
-        │   ├── LinkedQueue.java
-        │   ├── DoublyLinkedQueue.java
-        │   ├── CircularArrayQueue.java
-        │   ├── PriorityNode.java
-        │   └── PriorityQueue.java
-        ├── tree/
-        │   ├── TreeNode.java
-        │   ├── BinaryTree.java
-        │   ├── BinarySearchTree.java
-        │   └── HeapTree.java
-        ├── graph/
-        │   ├── Edge.java
-        │   ├── Graph.java
-        │   ├── CycleDetection.java
-        │   ├── MST.java
-        │   └── Dijkstra.java
-        ├── oop/
-        │   ├── Shape.java
-        │   ├── Circle.java
-        │   ├── Rectangle.java
-        │   └── Square.java
-        └── demo/
-            ├── LinkedListDemo.java
-            ├── SortingDemo.java
-            ├── StackDemo.java
-            ├── QueueDemo.java
-            ├── TreeDemo.java
-            ├── GraphDemo.java
-            ├── OopDemo.java
-            ├── AllDemos.java
-            └── SelfTest.java
-```
-
-`out/` (compiled classes and `algodat.jar`) is generated by the Quick Start commands and is ignored by `.gitignore`.
-
-## Quick Start
-
-Requires a JDK 17 or newer (`javac`, `java`, `jar` on your `PATH`).
-
-### PowerShell (Windows)
-
-```powershell
-# 1. Compile everything into out/
-New-Item -ItemType Directory -Force out | Out-Null
-javac -d out (Get-ChildItem -Recurse -Filter *.java src | ForEach-Object FullName)
-
-# 2. Run all demos
-java -cp out algodat.demo.AllDemos
-
-# 3. Run a single demo (LinkedListDemo, SortingDemo, StackDemo, QueueDemo, TreeDemo, GraphDemo, OopDemo)
-java -cp out algodat.demo.GraphDemo
-
-# 4. Run the automated self test
-java -cp out algodat.demo.SelfTest
-
-# 5. Package into out/algodat.jar and run from the jar
-Remove-Item out/algodat.jar -ErrorAction SilentlyContinue
-jar cf out/algodat.jar -C out .
-java -cp out/algodat.jar algodat.demo.AllDemos
-```
-
-### Bash (Linux / macOS / Git Bash)
-
-```bash
-# 1. Compile everything into out/
-mkdir -p out
-javac -d out $(find src -name '*.java')
-
-# 2. Run all demos
-java -cp out algodat.demo.AllDemos
-
-# 3. Run a single demo (LinkedListDemo, SortingDemo, StackDemo, QueueDemo, TreeDemo, GraphDemo, OopDemo)
-java -cp out algodat.demo.GraphDemo
-
-# 4. Run the automated self test
-java -cp out algodat.demo.SelfTest
-
-# 5. Package into out/algodat.jar and run from the jar
-rm -f out/algodat.jar
-jar cf out/algodat.jar -C out .
-java -cp out/algodat.jar algodat.demo.AllDemos
-```
-
-## Documentation
-
-Use the tab bar at the top of every page, or jump straight to a module: [Linked List](docs/LINKED_LIST.md), [Sorting](docs/SORTING.md), [Stack](docs/STACK.md), [Queue](docs/QUEUE.md), [Tree](docs/TREE.md), [Graph](docs/GRAPH.md), and the [Technical Report](docs/TECHNICAL_REPORT.md) (design, dependency diagram, Big-O matrix, test results, packaging).
-
----
-
-— | **Home** | [Next: Linked List →](docs/LINKED_LIST.md)
+        ├── demo/         # Contoh penggunaan & SelfTest
+        ├── graph/        # Implementasi Graph, Dijkstra, MST, CycleDetection
+        ├── linkedlist/   # Singly, Doubly, dan Circular Linked List
+        ├── oop/          # Contoh konsep OOP (Shape, Circle, dll.)
+        ├── queue/        # Queue, CircularArray, DoublyLinked, PriorityQueue
+        ├── sorting/      # Kumpulan algoritma pengurutan
+        ├── stack/        # Stack & konversi Infix ke Postfix
+        └── tree/         # BinaryTree, BST, dan HeapTree
